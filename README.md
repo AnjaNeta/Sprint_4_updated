@@ -28,5 +28,5 @@
 
 # Метод 9: get_list_of_favorites_books "Получаем список Избранных книг"
 1. Тест на получение списка избранных книг
-# Sprint_3 git init
-# Sprint_4_updated
+
+
